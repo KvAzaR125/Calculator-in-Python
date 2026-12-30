@@ -1,0 +1,25 @@
+print("calculator")
+while True:
+    num1 = int(input("Enter number 1: "))
+    oper = input("Enter operator (+, -, *, /, //, %, **): ")
+    num2 = int(input("Enter number 2: "))
+    if oper == "+":
+        result = num1 + num2
+    elif oper == "-":
+        result = num1 - num2
+    elif oper == "*":
+        result = num1 * num2
+    elif oper == "/":
+        result = num1 / num2
+    elif oper == "//":
+        result = num1 // num2
+    elif oper == "%":
+        result = num1 % num2
+    elif oper == "**":
+        result = num1 ** num2
+    print(result)
+    dec = input("Do you want to continue? Yes[Y] No[N]")
+    if dec == "Y":
+        continue
+    elif dec == "N":
+        break
