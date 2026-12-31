@@ -1,3 +1,5 @@
+def is_valid_operator(oper):
+    return oper in ["+", "-", "*", "/", "//", "%", "**"]
 def calculate(num1, oper, num2):
     if oper == "+":
         return num1 + num2
@@ -13,9 +15,6 @@ def calculate(num1, oper, num2):
         return num1 % num2
     elif oper == "**":
         return num1 ** num2
-    else:
-        return None
-
 
 print("calculator")
 
@@ -28,13 +27,12 @@ while True:
         print("Unknown symbol! Please try entering a number.")
         continue
 
+    if not is_valid_operator(oper):
+            print("Unknown operator!")
+            continue
     try:
         result = calculate(num1, oper, num2)
-
-        if result is None:
-            print("Unknown operator!")
-        else:
-            print(result)
+        print(result)
 
     except ZeroDivisionError:
         print("Division by 0 is impossible")
