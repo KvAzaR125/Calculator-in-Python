@@ -1,9 +1,9 @@
 print("calculator")
 while True:
     try:
-        num1 = int(input("Enter number 1: "))
+        num1 = float(input("Enter number 1: "))
         oper = input("Enter operator (+, -, *, /, //, %, **): ")
-        num2 = int(input("Enter number 2: "))
+        num2 = float(input("Enter number 2: "))
     except ValueError:
         print("Unknown symbol! Please try entering a number.")
         continue
